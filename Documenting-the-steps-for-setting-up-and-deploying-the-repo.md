@@ -17,8 +17,7 @@
 
 Troubleshooting:
 
-**If the build fails on npm post-install**
-Consider incrementing node version under `engines` in `package.json`
+**If the build fails on npm post-install** consider incrementing node version under `engines` in `package.json`
 
 [On future iterations of setting up repos](https://queue.acm.org/detail.cfm?id=3197520), consider:
 * deploying locally via Heroku on the node version specified in `package.json` to see if the build breaks
