@@ -14,7 +14,9 @@
 5. Change GitHub settings to rebase and merge PRs only
 6. Setup testing and debug environment
 * when using VSCode, use `Debug Jest Tests` config
+
 Troubleshooting:
+
 **If the build fails on npm post-install**
 Consider incrementing node version under `engines` in `package.json`
 
