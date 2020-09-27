@@ -3,6 +3,8 @@
 * run npm install
 * deploy locally via Heroku CLI
 2. Deploy to Heroku
+* connect GitHub account
+* choose settings to automate deployment
 3. Setup db on Digital Ocean
 * set mongodb URI secret via Heroku CLI
 * manually check deployment
