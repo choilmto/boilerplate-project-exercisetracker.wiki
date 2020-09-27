@@ -1,7 +1,7 @@
 1. Fork repository
-*clone on local
-*run npm install
-*deploy locally via Heroku CLI
+* clone on local
+* run npm install
+* deploy locally via Heroku CLI
 2. Deploy to Heroku
 3. Setup db on Digital Ocean
 * set mongodb URI secret via Heroku CLI
