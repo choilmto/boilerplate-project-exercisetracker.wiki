@@ -17,7 +17,7 @@
 
 Troubleshooting:
 
-**If the build fails on npm post-install** consider incrementing node version under `engines` in `package.json`
+**If the build fails on npm post-install** consider changing node version under `engines` in `package.json`
 
 [On future iterations of setting up repos](https://queue.acm.org/detail.cfm?id=3197520), consider:
 * changing GitHub settings to rebase and merge PRs only, before the first PR
