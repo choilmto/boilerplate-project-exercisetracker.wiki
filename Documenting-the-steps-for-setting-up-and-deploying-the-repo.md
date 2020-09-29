@@ -23,7 +23,7 @@ Troubleshooting:
 
 [On future iterations of setting up repos](https://queue.acm.org/detail.cfm?id=3197520), consider:
 * changing GitHub settings to rebase and merge PRs only, before the first PR
-* add branch restrictions at the start
+* add branch restrictions immediately after fork
 
 **To Do**
 
