@@ -14,6 +14,8 @@
 5. Change GitHub settings to rebase and merge PRs only
 6. Setup testing and debug environment
 * when using VSCode, use `Debug Jest Tests` config
+7. Create `test` folder
+8. Enable branch restrictions on default branch
 
 Troubleshooting:
 
@@ -21,12 +23,12 @@ Troubleshooting:
 
 [On future iterations of setting up repos](https://queue.acm.org/detail.cfm?id=3197520), consider:
 * changing GitHub settings to rebase and merge PRs only, before the first PR
+* add branch restrictions at the start
 
 **To Do**
 
 
 * organize files and folders
-* look into preventing pushing onto the default branch
 * deploying locally via Heroku on the node version specified in `package.json` to see if the build breaks
 * logging and metrics
 * stub out endpoints
