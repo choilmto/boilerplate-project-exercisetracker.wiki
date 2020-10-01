@@ -16,6 +16,7 @@
 * when using VSCode, use `Debug Jest Tests` config
 7. Create `test` folder
 8. Enable branch restrictions on default branch
+9. Install dotenv
 
 Troubleshooting:
 
@@ -25,11 +26,11 @@ Troubleshooting:
 * changing GitHub settings to rebase and merge PRs only, before the first PR
 * add branch restrictions immediately after fork
 * deploying locally via Heroku on the node version specified in `package.json` to see if the build breaks
+* install dotenv sooner
 
 **To Do**
 
 
 * organize files and folders
-* logging and metrics
 * stub out endpoints
 * write business logic and tests
