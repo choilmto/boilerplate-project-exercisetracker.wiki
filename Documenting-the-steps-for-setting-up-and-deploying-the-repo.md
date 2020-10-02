@@ -32,5 +32,4 @@ Troubleshooting:
 
 
 * organize files and folders
-* stub out endpoints
 * write business logic and tests
