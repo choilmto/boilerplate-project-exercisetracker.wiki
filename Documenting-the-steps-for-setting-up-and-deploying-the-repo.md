@@ -15,7 +15,7 @@
 6. Setup testing and debug environment
 * when using VSCode, use `Debug Jest Tests` config
 7. Create `test` folder
-8. Enable branch restrictions on default branch
+8. Enable branch restrictions on default branch, and more importantly, run `git config branch.[default branch].pushRemote no_push` on local.
 9. Install dotenv
 
 Troubleshooting:
@@ -32,4 +32,6 @@ Troubleshooting:
 
 
 * organize files and folders
-* write business logic and tests
+* refactor
+* write more tests
+* check validation and error handling
