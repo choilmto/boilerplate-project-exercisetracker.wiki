@@ -31,7 +31,4 @@ Troubleshooting:
 **To Do**
 
 
-* organize files and folders
-* refactor
-* write more tests
-* check validation and error handling
+* see [issues](https://github.com/choilmto/boilerplate-project-exercisetracker/issues)
